@@ -1,21 +1,21 @@
-Package: dbblue-postgres
-Version: 19~beta2-1
+Package: dbblue-19
 Architecture: amd64
-Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
-Depends: libc6 (>= 2.35), libicu70 (>= 70.1-1~), liblz4-1 (>= 0.0~r130), libreadline8 (>= 6.0), zlib1g (>= 1:1.1.4), adduser
-Filename: pool/jammy/main/dbblue-postgres_19~beta2-1_amd64.deb
-Size: 9193896
-MD5sum: 05b237f393b983cc7a35e2298abcd20c
-SHA1: f06659642d6f882a0c33d49ef6432fbb174ff368
-SHA256: b9a72f5118757c8aa2c62835bde6c38169bd91520b91aa88abe84e8fb427b385
-Section: database
+Version: 19.0-2.jammy
 Priority: optional
-Homepage: https://github.com/cybrosystech/postgres
-Description: DBblue - Odoo-tuned PostgreSQL 19 database server
- DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
- incremental materialized view engine, an in-memory columnar accelerator,
- and the pgvector extension, and defaults wal_compression to lz4.
+Section: database
+Maintainer: Cybrosys Technologies
+Installed-Size: 54084
+Depends: adduser, libc6 (>= 2.35), libcurl4 (>= 7.16.2), libicu70 (>= 70.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8 (>= 6.0), libssl3 (>= 3.0.0~~alpha1), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4)
+Filename: pool/jammy/main/dbblue-19_19.0-2.jammy_amd64.deb
+Size: 9792344
+MD5sum: 91470b8c0dc83686c54d6badd0ff9122
+SHA1: 4b5885a54348190b2d273b0af34efa20a737adb9
+SHA256: b39d418ea31bcc8225494595584a336ea32c43908dd0731577517f175af39823
+SHA512: 8bb2da1100930db066aa9d15dedbe615c17ab445fda3dbc04ea2448a69b6c6aea76406ad19643a37500be794a7c2dcc160fd06f33b1857f2c1ac8cf2d1357fde
+Description: DBblue 19 - custom PostgreSQL 19 server
+ DBblue's fork of PostgreSQL 19.0, built from git commit 3cf642a948.
  .
- The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
- service on port 5432 (listening on localhost by default).
+ Installs under /usr/lib/dbblue/19 and runs as the systemd service
+ dbblue-19@main on port 5435, so it can be installed next to the stock
+ postgresql-19 package.
 
