@@ -1,13 +1,13 @@
 Package: dbblue-postgres
-Version: 19~beta2-1
+Version: 19.0-1
 Architecture: amd64
 Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
-Depends: libc6 (>= 2.35), libicu70 (>= 70.1-1~), liblz4-1 (>= 0.0~r130), libreadline8 (>= 6.0), zlib1g (>= 1:1.1.4), adduser
-Filename: pool/jammy/main/dbblue-postgres_19~beta2-1_amd64.deb
-Size: 9193896
-MD5sum: 05b237f393b983cc7a35e2298abcd20c
-SHA1: f06659642d6f882a0c33d49ef6432fbb174ff368
-SHA256: b9a72f5118757c8aa2c62835bde6c38169bd91520b91aa88abe84e8fb427b385
+Depends: libc6 (>= 2.35), libcurl4 (>= 7.16.2), libicu70 (>= 70.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8 (>= 6.0), libssl3 (>= 3.0.0~~alpha1), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/jammy/main/dbblue-postgres_19.0-1_amd64.deb
+Size: 9470768
+MD5sum: 88403af6513be6758b2421e10f330979
+SHA1: 2229847233851f8155d7e4cf092668f45afd178f
+SHA256: 53c419ba87dedf4cdbb60b45cb18f0f591c2fc7e8b10b94c751b28f1aa9c9be0
 Section: database
 Priority: optional
 Homepage: https://github.com/cybrosystech/postgres
