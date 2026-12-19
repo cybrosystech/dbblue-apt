@@ -15,7 +15,7 @@ if [ "$(id -u)" -ne 0 ]; then
 fi
 
 echo "Adding DBblue repository for '$CODENAME' from $BASE ..."
-curl -fsSL "$BASE/dbblue-archive-keyring.asc" | gpg --dearmor -o /usr/share/keyrings/dbblue.gpg
+curl -fsSL "$BASE/dbblue-archive-keyring.asc" | gpg --batch --yes --dearmor -o /usr/share/keyrings/dbblue.gpg
 echo "deb [signed-by=/usr/share/keyrings/dbblue.gpg] $BASE $CODENAME main" \
   > /etc/apt/sources.list.d/dbblue.list
 apt-get update

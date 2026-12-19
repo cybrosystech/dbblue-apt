@@ -1,4 +1,46 @@
 Package: dbblue-postgres
+Version: 19.0-1
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0-1_amd64.deb
+Size: 9358646
+MD5sum: b4b100b5b4d3b61b9d2318df63df8732
+SHA1: f9185b1ad3cf48470b085a623ad4577a1fad3d4a
+SHA256: 72285bf742d3c94d85376d78cde0537332a893038a27cb50d7607540fdd9df5d
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19.0-2
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0-2_amd64.deb
+Size: 9357974
+MD5sum: 860519cdc65e3e647bcce6653f1e19b0
+SHA1: e50870c47b9d9401a637dde44aeb58981c1f44e9
+SHA256: 7eb5edc82fe7424292dfcb089df76f5e523c3cc6724527d23c7d71c34f54ae67
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
 Version: 19.0-3
 Architecture: amd64
 Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
@@ -8,6 +50,111 @@ Size: 9358280
 MD5sum: 3344cf43ab90081fc57ac4c3593e044c
 SHA1: e39334fbf7c03872909f4f17af3c7396d756283f
 SHA256: 4c7797c5dc4a0373ec59aadb7afa238a17822b3f2b9ef50585c2138598457558
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19.0-4
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0-4_amd64.deb
+Size: 9414472
+MD5sum: 41b4b98af8e2132b4cef6ef162fd7c6a
+SHA1: 8bcfee20af1fb5af19e9ba363762aa90588886c5
+SHA256: 58f1ea1765abe2afc0b78d62f3205f18d2d362daaa4d60c605bd31fb9d30d15c
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19.0~trial1-1
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0~trial1-1_amd64.deb
+Size: 9358024
+MD5sum: ee805e6c8918467d9348c38cd0f340be
+SHA1: 328ab90a5c2a597cf69ed92469c4ffd5b86a5e7c
+SHA256: 7f5ba5aae8a00fbe7d952cf81524ae0578aee4d35418de9f1a2a575bff04b0e0
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19.0~trial2-1
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0~trial2-1_amd64.deb
+Size: 9356702
+MD5sum: e997769614903c1fb938c07676e1b885
+SHA1: cd748bf04bd817e6449cbe57c392736fe226ce24
+SHA256: e09c41c49268a05a8471d33d4809f8f00997358b2a02b55d4f755bd9a517e8d9
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19.0~trial3-1
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19.0~trial3-1_amd64.deb
+Size: 9414994
+MD5sum: b252e45b65e6f917be14150e49344b69
+SHA1: e15e3f5eee9265afdab65e6410a785721ef3eb5e
+SHA256: 6aa60d9c8be35ccd3620076694022ecdfbe17a5af4306ba94369a56d980f3650
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
+Version: 19~beta2-1
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.38), libicu74 (>= 74.1-1~), liblz4-1 (>= 0.0~r130), libreadline8t64 (>= 6.0), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/noble/main/dbblue-postgres_19~beta2-1_amd64.deb
+Size: 9088114
+MD5sum: 08ea8867d11f559f1e0c296151ede45a
+SHA1: be151cfd62ab0b0563ac22dad5639720309712eb
+SHA256: 48d768e6242e6f593d699625820edcc5ff5c91da7c5f54e645a05e6e042295ef
 Section: database
 Priority: optional
 Homepage: https://github.com/cybrosystech/postgres
