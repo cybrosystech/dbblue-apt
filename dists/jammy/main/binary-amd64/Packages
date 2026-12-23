@@ -125,6 +125,27 @@ Description: DBblue - Odoo-tuned PostgreSQL 19 database server
  service on port 5432 (listening on localhost by default).
 
 Package: dbblue-postgres
+Version: 19.0-7
+Architecture: amd64
+Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
+Depends: libc6 (>= 2.35), libcurl4 (>= 7.16.2), libicu70 (>= 70.1-1~), liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libreadline8 (>= 6.0), libssl3 (>= 3.0.0~~alpha1), libsystemd0, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4), adduser
+Filename: pool/jammy/main/dbblue-postgres_19.0-7_amd64.deb
+Size: 9548692
+MD5sum: 1c344531fd64278ddfe10170908c9c16
+SHA1: 157ecf80f3ee9f296b499ca388f5ffeb215cc1dd
+SHA256: 997605df3bf7aeb7df3ecace12013d93b99fcc0319d400bfa0b53b8d1979bc26
+Section: database
+Priority: optional
+Homepage: https://github.com/cybrosystech/postgres
+Description: DBblue - Odoo-tuned PostgreSQL 19 database server
+ DBblue is a PostgreSQL 19 fork tuned for Odoo workloads. It bundles an
+ incremental materialized view engine, an in-memory columnar accelerator,
+ and the pgvector extension, and defaults wal_compression to lz4.
+ .
+ The server installs under /opt/dbblue/19 and runs as the "dbblue" systemd
+ service on port 5432 (listening on localhost by default).
+
+Package: dbblue-postgres
 Version: 19.0-7~alpha1~test1
 Architecture: amd64
 Maintainer: Cybrosys Technologies <dbblue@cybrosys.info>
